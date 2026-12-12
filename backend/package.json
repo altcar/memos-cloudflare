@@ -15,14 +15,14 @@
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20240620.0",
-    "@types/node": "^20.14.0",
+    "@types/node": "^22.20.8",
     "@types/uuid": "^9.0.8",
     "typescript": "^5.4.5",
-    "vitest": "^1.6.0",
-    "wrangler": "3.114.9"
+    "vitest": "^5.1.2",
+    "wrangler": "3.114.17"
   },
   "dependencies": {
     "hono": "^4.4.0",
-    "uuid": "^9.0.1"
+    "uuid": "^14.0.3"
   }
 } 
